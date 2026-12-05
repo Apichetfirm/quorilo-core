@@ -1,4 +1,4 @@
-param([string]$OutputDirectory)
+param([string]$OutputDirectory,[string]$WebView2PackagePath)
 $ErrorActionPreference='Stop'
 $manifest=Get-Content -LiteralPath (Join-Path $PSScriptRoot 'free-core/source-manifest.json') -Raw | ConvertFrom-Json
 if($manifest.schema -ne 1 -or $manifest.edition -ne 'FreeCore'){throw 'Invalid Free Core source manifest'}
@@ -16,6 +16,7 @@ foreach($name in ($sources | Select-Object -Unique)){
 $framework=Join-Path $env:WINDIR 'Microsoft.NET/Framework64/v4.0.30319'
 $compiler=Join-Path $framework 'csc.exe'
 if(-not(Test-Path -LiteralPath $compiler)){throw 'Build Free Core on Windows with .NET Framework 4.8/WPF installed'}
+& (Join-Path $PSScriptRoot 'fetch-webview2.ps1') -PackagePath $WebView2PackagePath
 & (Join-Path $PSScriptRoot 'compile-motion-shader.ps1')
 & (Join-Path $PSScriptRoot 'compile-views.ps1')
 $refs=@('System.dll','System.Net.Http.dll','System.Core.dll','System.Xaml.dll','System.Web.Extensions.dll','System.Management.dll','System.Drawing.dll','System.Windows.Forms.dll','Microsoft.CSharp.dll') | ForEach-Object {'/reference:'+(Join-Path $framework $_)}

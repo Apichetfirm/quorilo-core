@@ -14,13 +14,19 @@ powershell -NoProfile -File .\build_free_core.ps1
 Open `build-free-core/Unified/CreditMonitor.exe`. `build_unified.ps1 -FreeCore`
 is the private monorepo convenience entry. The clean export needs only the files
 listed in `source-manifest.json`; real Account/QA/Companion clients and commerce
-configuration are excluded. No account, private key, NuGet download, obfuscator,
+configuration are excluded. No account, private key, obfuscator,
 installer or signing operation is required. Provider logos and application icon
 files are optional and are omitted from this build. Provider names remain text.
 
-Dependencies: Windows built-in `winsqlite3.dll` for Insights; the included Noto
-Sans Thai fonts/OFL; the included WebView2 SDK DLL/loader and notices. Gemini Apps
-also needs Microsoft's WebView2 Runtime. Codex/Claude require their user-installed
+The build downloads Microsoft.Web.WebView2 SDK 1.0.4258.31 from NuGet when the
+SDK files are missing or fail SHA-256 verification. It verifies SHA-256 for the
+package and both DLLs. For an offline build, pass the local NuGet package to
+`build_free_core.ps1 -WebView2PackagePath <path-to-nupkg>`. The SDK files use
+BSD-3-Clause, with notices in `vendor/WebView2`. To use Gemini Apps, install the
+Microsoft Edge WebView2 Evergreen Runtime separately.
+
+The build also uses Windows built-in `winsqlite3.dll` for Insights and includes
+the Noto Sans Thai fonts/OFL. Codex/Claude require their user-installed
 CLI. Free Gemini CLI uses only an already valid session from its own cache; it
 never bundles an OAuth client secret, refreshes/acquires tokens or rewrites that
 cache. When the session expires, reconnect with the provider CLI. This limited

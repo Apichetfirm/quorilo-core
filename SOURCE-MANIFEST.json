@@ -15,8 +15,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 73,
-      "sha256": "71e05d319dfe49aaf4acbefb7d46c48f25a6f3cfbec8f529a6fc2a610386a5de"
+      "bytes": 209,
+      "sha256": "fb508e5e498708c1c65d51a31c2d275b4aded2b01763f5626446733c5717e64d"
     },
     {
       "path": "ARCHITECTURE.md",
@@ -40,8 +40,8 @@
     },
     {
       "path": "DEPENDENCY-PROVENANCE.json",
-      "bytes": 1475,
-      "sha256": "18e235c05f812c5b3b6898cd618223bc9d57e5494d6ade1fa3ae817d3dba8ae9"
+      "bytes": 1415,
+      "sha256": "39db4f5efdd84f4dae27c6e6bb5dd2056b1015a88bb19215f12a8e0d3e70fe4d"
     },
     {
       "path": "LICENSE",
@@ -50,8 +50,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4321,
-      "sha256": "c660a17009be400f1ab3b028a12ad9f30c0ae99b4a0fb23d47f96be3b874e53f"
+      "bytes": 4480,
+      "sha256": "4780168b3d6cb55b2c097c9a1791df22b7198dea3fceb28f1f66ac16cc2322bf"
     },
     {
       "path": "SECURITY.md",
@@ -65,8 +65,8 @@
     },
     {
       "path": "THIRD-PARTY-NOTICES.md",
-      "bytes": 1146,
-      "sha256": "a5d2589857e4b8bd9a80c2e274631aee655d2afbba7d66867a78e612b12b8be9"
+      "bytes": 1032,
+      "sha256": "3cd509799cfb945344ada227fa97ce4fb844eac17a58c68ce2f43ea3db3ada2b"
     },
     {
       "path": "desktop/assets/Fonts/NotoSansThai-Bold.ttf",
@@ -100,8 +100,8 @@
     },
     {
       "path": "desktop/build_free_core.ps1",
-      "bytes": 6133,
-      "sha256": "316de4e604adfe75fdf812b73ec4846785cbea4a6e278f32f4d1f80780a0ca62"
+      "bytes": 6245,
+      "sha256": "fd46ea5d7ef1b151bd6e416486e6832982ebc4a3b6e42837175f8a4fc9c8c4d9"
     },
     {
       "path": "desktop/compile-motion-shader.ps1",
@@ -114,9 +114,14 @@
       "sha256": "939d09fcbd89fd3c32f822e12d5b12c97468409ee3a237bb0b23a8e9ca5552bd"
     },
     {
+      "path": "desktop/fetch-webview2.ps1",
+      "bytes": 4188,
+      "sha256": "fb1047e206301a8d7b42d2fdc86b3b424cd250ea16835807af3bbbb5243d90a1"
+    },
+    {
       "path": "desktop/free-core/FREE-CORE-NOTICE.txt",
-      "bytes": 654,
-      "sha256": "f488aa390d9fa9f1d71feb8f969f3cd069febcbee4812969d81c022cf8f7d8b0"
+      "bytes": 1023,
+      "sha256": "39e4bc4c402b2f3efa711748345ffff52838fd4fb3165fd662b7c818a2017886"
     },
     {
       "path": "desktop/free-core/PRIVACY.th.md",
@@ -125,13 +130,13 @@
     },
     {
       "path": "desktop/free-core/README.md",
-      "bytes": 2555,
-      "sha256": "28bf7be8e7f4000c6f8a8fafc90c085f1e590db23530eb7698b1c6cea541edcd"
+      "bytes": 2895,
+      "sha256": "b4c04a3faff472b2278c7fb8fed7459efdedb9f4952ebe0bfd5d27f4a6db0b56"
     },
     {
       "path": "desktop/free-core/source-manifest.json",
-      "bytes": 3336,
-      "sha256": "20ea360803e64323083522abf8ed3ec834e76868ed71ddf8dd44586b385f016a"
+      "bytes": 3265,
+      "sha256": "3eaeeba3723fa5d7e7eaed9dfcc922e67cd8f0ea919df1330d43498180c9ba18"
     },
     {
       "path": "desktop/src/AdditionalProviderRuntime.cs",
@@ -524,11 +529,6 @@
       "sha256": "9077b9893a90e2638fcfff3531ac6ff2728d23e134260bd6ada8b2539cf2be45"
     },
     {
-      "path": "desktop/vendor/WebView2/Microsoft.Web.WebView2.Core.dll",
-      "bytes": 698208,
-      "sha256": "d60e6e94245078cb56e44ebd5f360dc04bf18e460136be93bfc4cfca43b98505"
-    },
-    {
       "path": "desktop/vendor/WebView2/WebView2-LICENSE.txt",
       "bytes": 1487,
       "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55"
@@ -537,11 +537,6 @@
       "path": "desktop/vendor/WebView2/WebView2-NOTICE.txt",
       "bytes": 3894,
       "sha256": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90"
-    },
-    {
-      "path": "desktop/vendor/WebView2/WebView2Loader.dll",
-      "bytes": 194912,
-      "sha256": "3426dcc55fdfb8b5e7ac623cf33b4ccf283fbf68a0c5a65bddfdb4d749a8abee"
     },
     {
       "path": "planner/.github/ISSUE_TEMPLATE/bug_report.md",

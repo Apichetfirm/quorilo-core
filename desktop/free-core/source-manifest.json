@@ -111,8 +111,6 @@
     "assets/Fonts/NotoSansThai-SemiBold.ttf",
     "assets/Fonts/NotoSansThai-Bold.ttf",
     "assets/Fonts/OFL.txt",
-    "vendor/WebView2/Microsoft.Web.WebView2.Core.dll",
-    "vendor/WebView2/WebView2Loader.dll",
     "vendor/WebView2/WebView2-LICENSE.txt",
     "vendor/WebView2/WebView2-NOTICE.txt",
     "assets/GeminiCLI-LICENSE.txt"
@@ -120,6 +118,7 @@
   "optionalAssets": [],
   "buildFiles": [
     "build_free_core.ps1",
+    "fetch-webview2.ps1",
     "compile-motion-shader.ps1",
     "compile-views.ps1",
     "free-core/source-manifest.json",

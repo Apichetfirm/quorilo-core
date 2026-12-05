@@ -9,3 +9,9 @@ AGPL-3.0-only applies to the selected Quorilo Free Core desktop source. See the
 root LICENSE in the clean source export. The offline Reset Planner has its own MIT
 license. Keep third-party notices with their corresponding fonts and WebView2
 components.
+
+The build downloads Microsoft.Web.WebView2 SDK 1.0.4258.31 from NuGet and
+verifies the package and both DLLs with SHA-256. The SDK files use BSD-3-Clause.
+See WebView2-LICENSE.txt and WebView2-NOTICE.txt in the source vendor/WebView2
+directory and alongside the built Gemini reader. Install the Microsoft Edge
+WebView2 Evergreen Runtime separately to use Gemini Apps.

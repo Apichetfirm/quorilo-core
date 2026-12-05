@@ -3,14 +3,13 @@
 Noto Sans Thai font files retain the SIL Open Font License and copyright in
 `desktop/assets/Fonts/OFL.txt`; no font is relicensed as project code.
 
-Microsoft.Web.WebView2 SDK1.0.4258.31 net462 CoreDLL and win-x64 native loader,
-LICENSE.txt and NOTICE.txt were byte-compared with the official NuGet package.
-The included files retain Microsoft's redistribution conditions; see
-`desktop/vendor/WebView2/WebView2-LICENSE.txt` and WebView2-NOTICE.txt and the exact
-hashes/source in DEPENDENCY-PROVENANCE.json. The separate WebView2 Runtime is not
-bundled or silently installed. Windows/.NET are platform prerequisites, not
-relicensed components. Gemini CLI's applicable notice is retained alongside the
-reader even though the CLI itself is not redistributed.
+The build downloads Microsoft.Web.WebView2 SDK 1.0.4258.31 from NuGet and verifies
+SHA-256 for the package, net462 Core DLL and win-x64 native loader using the pins
+in `DEPENDENCY-PROVENANCE.json`. The SDK files use BSD-3-Clause. See
+`WebView2-LICENSE.txt` and `WebView2-NOTICE.txt` in `desktop/vendor/WebView2`.
+Install the Microsoft Edge WebView2 Evergreen Runtime separately to use Gemini
+Apps. Windows and .NET are platform prerequisites. The Gemini reader includes
+the Gemini CLI notice.
 
 Provider logo PNGs and private branding assets are excluded pending explicit
 redistribution rights; the desktop has text fallbacks. Provider names identify

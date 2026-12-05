@@ -2,6 +2,9 @@ node_modules/
 outputs/
 build-free-core/
 build-private/
+/desktop/vendor/WebView2/Microsoft.Web.WebView2.Core.dll
+/desktop/vendor/WebView2/WebView2Loader.dll
+/desktop/vendor/WebView2/.fetch-*/
 *.log
 .env
 .env.*
