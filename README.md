@@ -26,10 +26,13 @@ pwsh -File desktop/build_free_core.ps1 -OutputDirectory "$env:TEMP/Quorilo-Free-
 
 Windows PowerShell may be used instead of pwsh. The build reads only the explicit
 `desktop/free-core/source-manifest.json` inputs. No private Commerce.json, account
-signing key, obfuscator, Stripe account, Git credential or package feed is needed.
-Gemini Apps requires the separately installed Microsoft Edge WebView2 Runtime.
-The included SDKDLL/loader and legal files match the pinned official package in
-DEPENDENCY-PROVENANCE.json; runtime installation is not performed silently.
+signing key, obfuscator, Stripe account or Git credential is needed.
+
+The build downloads Microsoft.Web.WebView2 SDK 1.0.4258.31 from NuGet and verifies
+the package and both DLLs against the SHA-256 pins in `DEPENDENCY-PROVENANCE.json`.
+For an offline build, pass the local NuGet package via `-WebView2PackagePath`.
+The SDK files use BSD-3-Clause, with notices in `desktop/vendor/WebView2`.
+To use Gemini Apps, install the Microsoft Edge WebView2 Evergreen Runtime separately.
 
 Build output is a local candidate, not an approved signed installer. Keep legal
 notices with runtime files. Do not install over personal data merely to test.
